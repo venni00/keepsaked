@@ -16,4 +16,4 @@ cp -R ../node_modules/bootstrap/js themes/bootstrap/assets/js/bootstrap-new
 rm -rf themes/bootstrap/assets/js/bootstrap
 mv themes/bootstrap/assets/js/bootstrap-new themes/bootstrap/assets/js/bootstrap
 cp -R ../node_modules/bootstrap/scss/. themes/bootstrap/assets/scss/bootstrap/
-hugo --minify --cleanDestinationDir
+hugo --minify --cleanDestinationDir "$@"

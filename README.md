@@ -27,6 +27,10 @@ Follow the [deployment guide](docs/content/docs/deployment.md) to configure Clou
 
 Version 0.1 targets small collections. It clones main into memory for each write. Browser search operates on a full snapshot. D1 caching is optional. Test account limits and restore procedures with disposable data first.
 
+## Documentation site
+
+The [GitHub Pages manual](https://venni00.github.io/keepsaked/docs/) builds from the docs directory. The Publish documentation workflow publishes updates to main and can also run manually.
+
 ## Verify
 
 Use Hugo Extended 0.147.9 on Linux for the manual and combined builds.

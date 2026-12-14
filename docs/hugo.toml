@@ -3,7 +3,7 @@ title = "keepsaked"
 languageCode = "en"
 theme = ["lotusdocs","bootstrap"]
 [params.social]
-github = "https://github.com/venni00/keepsaked"
+github = "venni00/keepsaked"
 [params.docs]
 darkMode = true
 themeColor = "emerald"
