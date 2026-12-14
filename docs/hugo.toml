@@ -1,0 +1,18 @@
+baseURL = "/"
+title = "keepsaked"
+languageCode = "en"
+theme = ["lotusdocs","bootstrap"]
+[params.social]
+github = "https://github.com/venni00/keepsaked"
+[params.docs]
+darkMode = true
+themeColor = "emerald"
+sidebarIcons = true
+toc = true
+tocMobile = true
+repoURL = "https://github.com/venni00/keepsaked"
+repoBranch = "main"
+[params.flexsearch]
+enabled = true
+[params.footer]
+copyright = "keepsaked · Hugo & Lotus Docs"

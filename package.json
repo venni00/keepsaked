@@ -1,0 +1,44 @@
+{
+  "name": "keepsaked",
+  "version": "0.1.0",
+  "description": "Private bookmarks with one Git commit per save",
+  "scripts": {
+    "dev": "vite --mode demo",
+    "build": "vite build && npm run docs && cp -R docs/public/docs dist/",
+    "demo": "vite build --mode demo && npm run docs && cp -R docs/public/docs dist/",
+    "test": "node --import tsx --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "docs": "bash docs/build.sh",
+    "deploy": "npm run build && wrangler deploy -c wrangler.local.jsonc"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@isomorphic-git/lightning-fs": "^4.10.5",
+    "age-encryption": "^0.3.1",
+    "aws4fetch": "^1.0.20",
+    "buffer": "^6.0.3",
+    "dompurify": "^3.5.1",
+    "hono": "^5.0.3",
+    "isomorphic-git": "^1.45.12",
+    "jose": "^6.3.1",
+    "lucide-preact": "^1.91.0",
+    "marked": "^18.4.1",
+    "memfs": "^4.80.1",
+    "preact": "^11.3.0",
+    "smol-toml": "^1.9.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261211.1",
+    "@popperjs/core": "^2.11.8",
+    "@types/node": "^26.6.12",
+    "bootstrap": "^5.3.3",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "wrangler": "^4.173.1"
+  },
+  "private": true
+}

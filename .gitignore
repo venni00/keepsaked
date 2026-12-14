@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wrangler/
+.env*
+.dev.vars*
+docs/themes/
+docs/public/
+docs/resources/
+docs/.hugo_build.lock
+wrangler.local.jsonc
+*.age
+*.key

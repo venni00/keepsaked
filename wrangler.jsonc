@@ -1,0 +1,17 @@
+{
+  "name": "keepsaked",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {"directory":"dist","binding":"ASSETS","not_found_handling":"single-page-application","run_worker_first":true},
+  "routes":[{"pattern":"bookmarks.example.com","custom_domain":true}],
+  "artifacts":[{"binding":"ARTIFACTS","namespace":"REPLACE_ME"}],
+  "vars":{
+    "REPO":"keepsaked-data",
+    "OWNER":"owner@example.com",
+    "ACCESS_TEAM":"replace-me",
+    "ACCESS_AUD":"REPLACE_ME"
+  }
+}
